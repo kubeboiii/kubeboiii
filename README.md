@@ -7,8 +7,8 @@
 Cloud-native open-source engineer working across the CNCF ecosystem, Kubernetes, AWS, and distributed systems.
 
 ![Merged PRs](https://img.shields.io/badge/Merged_PRs-8-fb8500?style=flat)
-![Open PRs](https://img.shields.io/badge/Open_PRs-2-fb8500?style=flat)
-![Repos](https://img.shields.io/badge/Repos-7-fb8500?style=flat)
+![Open PRs](https://img.shields.io/badge/Open_PRs-1-fb8500?style=flat)
+![Repos](https://img.shields.io/badge/Repos-6-fb8500?style=flat)
 
 #### Contributor mix
 
@@ -24,7 +24,6 @@ Cloud-native open-source engineer working across the CNCF ecosystem, Kubernetes,
 
 #### Contributing to
 
-- **[pipe-cd/pipecd](https://github.com/pipe-cd/pipecd)** · *GitOps / CD* [![GitHub stars](https://img.shields.io/badge/stars-1.4k-gold?style=flat)](https://github.com/pipe-cd/pipecd/stargazers) - open: [Add devcontainer for contributor environment](https://github.com/pipe-cd/pipecd/pull/6904)
 - **[volcano-sh/volcano](https://github.com/volcano-sh/volcano)** [![GitHub stars](https://img.shields.io/badge/stars-6.1k-gold?style=flat)](https://github.com/volcano-sh/volcano/stargazers) - [ci: set read-only default GitHub Actions permissions](https://github.com/volcano-sh/volcano/pull/5369), open: [metriccollect: use memory working set for agent eviction metrics](https://github.com/volcano-sh/volcano/pull/5337)
 - **[pulumi/pulumi-aws](https://github.com/pulumi/pulumi-aws)** [![GitHub stars](https://img.shields.io/badge/stars-579-gold?style=flat)](https://github.com/pulumi/pulumi-aws/stargazers) - [docs: replace Terraform lifecycle block with Pulumi ignoreChanges in …](https://github.com/pulumi/pulumi-aws/pull/6277)
 - **[volcano-sh/agentcube](https://github.com/volcano-sh/agentcube)** [![GitHub stars](https://img.shields.io/badge/stars-175-gold?style=flat)](https://github.com/volcano-sh/agentcube/stargazers) - [manifests: load REDIS_PASSWORD from Secret via secretKeyRef](https://github.com/volcano-sh/agentcube/pull/372)
@@ -33,4 +32,4 @@ Cloud-native open-source engineer working across the CNCF ecosystem, Kubernetes,
 - **[kagent-dev/website](https://github.com/kagent-dev/website)** [![GitHub stars](https://img.shields.io/badge/stars-21-gold?style=flat)](https://github.com/kagent-dev/website/stargazers) - [fix(footer): update trademark link to LF Projects policies](https://github.com/kagent-dev/website/pull/378)
 
 
-*Last updated: 2026-11-01*
+*Last updated: 2026-11-08*
